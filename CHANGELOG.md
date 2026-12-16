@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.2.1](https://github.com/fuzoh/simu-tyro/compare/v2.2.0...v2.2.1) (2026-12-16)
+
+
+### Build System
+
+* **deps-dev:** bump development dependencies and fix the token coverage check ([#156](https://github.com/fuzoh/simu-tyro/issues/156)) ([cd006c2](https://github.com/fuzoh/simu-tyro/commit/cd006c2a91e53c009ebaf100fd2d171a960e29b9))
+* **deps:** bump the production-dependencies group across 1 directory with 11 updates ([#157](https://github.com/fuzoh/simu-tyro/issues/157)) ([8bfab57](https://github.com/fuzoh/simu-tyro/commit/8bfab579d65a706cc473098fecd00d689f14d950))
+
+
+### Continuous Integration
+
+* bump jdx/jactionlint from 2.5.0 to 2.7.0 ([#155](https://github.com/fuzoh/simu-tyro/issues/155)) ([60125d1](https://github.com/fuzoh/simu-tyro/commit/60125d1641f32a6503c4c4c997acfe00fe2b1424))
+
 ## [2.2.0](https://github.com/fuzoh/simu-tyro/compare/v2.1.0...v2.2.0) (2026-11-15)
 
 
