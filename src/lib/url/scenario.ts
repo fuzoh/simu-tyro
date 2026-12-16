@@ -101,17 +101,20 @@ type Values<T> = T[keyof T];
 type Covers<Token extends string, Table> = [Token] extends [Values<Table>]
   ? [Values<Table>] extends [Token]
     ? true
-    : never
-  : never;
+    : false
+  : false;
 
-const TOKEN_TABLES_COVER_TUPLES: [
-  Covers<ConstructionToken, typeof CONSTRUCTION_TOKEN_BY_ID>,
-  Covers<RopeClassToken, typeof ROPE_CLASS_TOKEN_BY_ID>,
-  Covers<TensioningSideToken, typeof TENSIONING_SIDE_TOKEN_BY_ID>,
-  Covers<TensioningDeviceToken, typeof TENSIONING_DEVICE_TOKEN_BY_ID>,
-  Covers<TightnessKey, typeof DRIVER_KEY>,
-] = [true, true, true, true, true];
-void TOKEN_TABLES_COVER_TUPLES;
+type AssertCoverage<T extends readonly true[]> = T;
+
+export type TokenTablesCoverTuples = AssertCoverage<
+  [
+    Covers<ConstructionToken, typeof CONSTRUCTION_TOKEN_BY_ID>,
+    Covers<RopeClassToken, typeof ROPE_CLASS_TOKEN_BY_ID>,
+    Covers<TensioningSideToken, typeof TENSIONING_SIDE_TOKEN_BY_ID>,
+    Covers<TensioningDeviceToken, typeof TENSIONING_DEVICE_TOKEN_BY_ID>,
+    Covers<TightnessKey, typeof DRIVER_KEY>,
+  ]
+>;
 
 /**
  * The read side of a token table, derived so the two directions cannot disagree. The result is
